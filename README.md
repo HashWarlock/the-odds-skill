@@ -52,9 +52,24 @@ Agent will check for your API key, pick the right endpoint, fetch the data, and 
 
 ## OpenClaw Quick Start
 
-1. Set your key in the shell where OpenClaw runs:
+1. Configure Credentials
+   OpenClaw — add to `~/.openclaw/openclaw.json`:
+   ```json
+   {
+     "skills": {
+       "entries": {
+         "privy": {
+           "env": {
+             "THE_ODDS_API_KEY": "your-api-key"
+           }
+         }
+       }
+     }
+   }
+   ```
+   Other platforms — set environment variables:
    ```bash
-   export THE_ODDS_API_KEY='your_key_here'
+   export THE_ODDS_API_KEY=""
    ```
 2. Confirm the skill is available to the agent (`skills/the-odds-api/SKILL.md` present in the skill path).
 3. Start with a direct request like: "Show current NBA moneylines in US format."
@@ -94,6 +109,14 @@ skills/
   the-odds-api/
     SKILL.md          # Core skill: triggers, patterns, quick reference
     api-reference.md  # Full endpoint docs, all params, response shapes
+```
+
+## OpenClaw Quality Checks
+
+Run all OpenClaw usability contract checks:
+
+```bash
+bash tests/openclaw/run_all.sh
 ```
 
 ## License
