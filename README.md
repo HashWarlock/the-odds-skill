@@ -1,10 +1,10 @@
-# The Odds API — Claude Code Plugin
+# The Odds API Skill
 
-A Claude Code skill that lets Claude fetch live sports odds, scores, and betting market data directly — no MCP server, no scripts to run. Just ask.
+A skill that lets Agents fetch live sports odds, scores, and betting market data directly — no MCP server, no scripts to run. Just ask.
 
 ## What It Does
 
-When you ask Claude about sports odds, it fetches live data immediately using `curl` against [The Odds API v4](https://the-odds-api.com/liveapi/guides/v4):
+When you ask the Agent about sports odds, it fetches live data immediately using `curl` against [The Odds API v4](https://the-odds-api.com/liveapi/guides/v4):
 
 - **Live odds** — NFL, NBA, MLB, NHL, soccer (EPL, Champions League, MLS, and more)
 - **Game scores** — live and recent results
@@ -40,7 +40,7 @@ ln -s $(pwd)/the-odds-skill/skills/the-odds-api ~/.claude/skills/the-odds-api
 
 ## Usage
 
-Just ask Claude naturally:
+Just ask the Agent naturally:
 
 - "What are the current NFL odds?"
 - "Show me tonight's NBA lines"
@@ -48,7 +48,7 @@ Just ask Claude naturally:
 - "What Premier League games are this weekend?"
 - "Get the scores from yesterday's MLB games"
 
-Claude will check for your API key, pick the right endpoint, fetch the data, and present it readably — no code required.
+Agent will check for your API key, pick the right endpoint, fetch the data, and present it readably — no code required.
 
 ## Supported Sports
 
@@ -58,7 +58,7 @@ NFL, College Football, NBA, College Basketball, MLB, NHL, EPL, Champions League,
 
 - Listing sports and events: **free** (no quota used)
 - Odds and scores: **1 credit** per request
-- Historical odds: **10x cost** — Claude will warn you before calling
+- Historical odds: **10x cost** — Agent will warn you before calling
 
 ## Files
 
