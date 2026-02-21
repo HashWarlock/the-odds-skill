@@ -50,6 +50,33 @@ Just ask the Agent naturally:
 
 Agent will check for your API key, pick the right endpoint, fetch the data, and present it readably — no code required.
 
+## OpenClaw Quick Start
+
+1. Set your key in the shell where OpenClaw runs:
+   ```bash
+   export THE_ODDS_API_KEY='your_key_here'
+   ```
+2. Confirm the skill is available to the agent (`skills/the-odds-api/SKILL.md` present in the skill path).
+3. Start with a direct request like: "Show current NBA moneylines in US format."
+
+## OpenClaw Prompt Patterns
+
+- "Show me NFL odds this week (h2h, US books, american format)."
+- "List today’s EPL matches and top bookmaker prices."
+- "Get live NBA scores from the last day."
+- "Compare spreads for Lakers vs Celtics across major books."
+- "What upcoming MLB games are available right now?"
+- "List active sports keys I can query first."
+
+## OpenClaw Troubleshooting
+
+- Missing API key error:
+  - Run `export THE_ODDS_API_KEY='your_key_here'` in the active shell/session.
+- Unknown sport key:
+  - Ask OpenClaw to list sports first (`/v4/sports`) and use the exact `key`.
+- Historical quota warning:
+  - Historical endpoints are 10x quota cost; confirm explicitly before requesting historical odds.
+
 ## Supported Sports
 
 NFL, College Football, NBA, College Basketball, MLB, NHL, EPL, Champions League, La Liga, Bundesliga, Serie A, Ligue 1, MLS, ATP Tennis, PGA Golf, UFC/MMA, Boxing, and more.
