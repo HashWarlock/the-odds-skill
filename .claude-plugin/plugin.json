@@ -1,0 +1,12 @@
+{
+  "name": "the-odds-api",
+  "description": "Live sports odds, scores, and betting market data via The Odds API. Teaches Claude to fetch NFL, NBA, MLB, NHL, and soccer odds directly using curl.",
+  "version": "1.0.0",
+  "author": {
+    "name": "hashwarlock"
+  },
+  "homepage": "https://github.com/hashwarlock/the-odds-skill",
+  "repository": "https://github.com/hashwarlock/the-odds-skill",
+  "license": "MIT",
+  "keywords": ["sports", "odds", "betting", "nfl", "nba", "mlb", "nhl", "soccer", "the-odds-api"]
+}
