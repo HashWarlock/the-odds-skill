@@ -21,6 +21,16 @@ Before any API call, verify the key is set:
 
 If unset, tell the user: `export THE_ODDS_API_KEY='your_key'` — then stop. Do not prompt for the key inline or hardcode a placeholder.
 
+## OpenClaw Response Contract
+
+For OpenClaw responses, use this fixed output shape:
+1. **Intent:** One short line confirming sport + request type.
+2. **Data Summary:** Key result snapshot (games/markets/books found).
+3. **Top 3 Actionable Lines:** Three concise bullets with the most decision-useful odds/scores.
+4. **Quota Note:** Include cost/credit impact when applicable.
+
+If THE_ODDS_API_KEY is unset: stop and return setup command.
+
 ## Quick Reference — The 4 Main Endpoints
 
 | Intent | Endpoint | Quota |
@@ -31,6 +41,12 @@ If unset, tell the user: `export THE_ODDS_API_KEY='your_key'` — then stop. Do 
 | List upcoming games | `/sports/{sport}/events` | Free |
 
 **Do not use `/historical/`** unless the user explicitly asks — it costs **10x quota**.
+
+## Clarification Policy
+
+Ask one clarifying question only when request inputs are ambiguous (sport, market, or timeframe).  
+If the user request is sufficiently clear, fetch immediately with no extra questions.  
+Do not call /historical/ without explicit user confirmation.
 
 ## Sport Keys (Common)
 
