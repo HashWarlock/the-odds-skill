@@ -58,7 +58,7 @@ Agent will check for your API key, pick the right endpoint, fetch the data, and 
    {
      "skills": {
        "entries": {
-         "privy": {
+         "the-odds-api": {
            "env": {
              "THE_ODDS_API_KEY": "your-api-key"
            }
